@@ -1,12 +1,12 @@
 Links to and notes about various tools for building languages, whether "traditional" or "domain-specific"  (both internal and external).
 
-# Hardcore:
+## Hardcore:
 
 * [Katahdin](http://www.chrisseaton.com/katahdin/)
 * [OMeta](http://tinlizzie.org/ometa/)
 
 
-# Dialect builders:
+## Dialect builders:
 
 * REBOL
 * Io (?)
@@ -14,7 +14,7 @@ Links to and notes about various tools for building languages, whether "traditio
 * Ruby
 
 
-# Parser Tools:
+## Parser Tools:
 
 * [ANTLR](http://antlr.org)
 * yacc/lex - bison/flex
