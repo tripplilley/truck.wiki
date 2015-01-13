@@ -1,0 +1,1 @@
+* [A Conversation with Alan Kay (ACM Queue)](http://queue.acm.org/detail.cfm?id=1039523)
