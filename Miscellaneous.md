@@ -2,3 +2,4 @@
 * [Concepts, Techniques, and Models of Computer Programming](http://ctm.info.ucl.ac.be/)
     * [Classification of the principal programming paradigms](http://www.info.ucl.ac.be/~pvr/paradigms.html) ([PDF diagram](http://www.info.ucl.ac.be/~pvr/paradigmsDIAGRAMeng108.pdf))
 * [Bret Victor's Drawing Dynamic Visualizations](http://vimeo.com/66085662)
+* [Self-Adjusting Computation](http://www.umut-acar.org/self-adjusting-computation)
