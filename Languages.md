@@ -1,0 +1,3 @@
+Interesting programming languages and paradigms to mine for inspiration...
+
+* [Bloom ("disorderly distributed computing")](http://www.bloom-lang.net/)
